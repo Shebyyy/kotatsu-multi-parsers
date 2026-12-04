@@ -1,0 +1,29 @@
+{
+  "repositories": [
+    {
+      "owner": "Kotatsu-Redo",
+      "repo": "kotatsu-parsers-redo",
+      "enabled": true
+    },
+    {
+      "owner": "glitch-228",
+      "repo": "kaisoku-parsers",
+      "enabled": true
+    },
+    {
+      "owner": "hany18h",
+      "repo": "kotatsu-parsers",
+      "enabled": true
+    },
+    {
+      "owner": "skepsun",
+      "repo": "kototoro-parsers",
+      "enabled": true
+    },
+    {
+      "owner": "Gekkoushi",
+      "repo": "plugin-source",
+      "enabled": true
+    }
+  ]
+}

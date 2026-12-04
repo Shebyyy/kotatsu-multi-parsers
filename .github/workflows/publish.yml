@@ -33,13 +33,14 @@ jobs:
             -   name: Check for new commits in each repo 🔍
                 id: changed
                 run: |
-                    REPOS=(
-                        "Kotatsu-Redo/kotatsu-parsers-redo"
-                        "glitch-228/kaisoku-parsers"
-                        "hany18h/kotatsu-parsers"
-                        "skepsun/kototoro-parsers"
-                        "Gekkoushi/plugin-source"
+                    mapfile -t REPOS < <(
+                        jq -r '.repositories[] | select(.enabled == true) | "\(.owner)/\(.repo)"' config/repos.json
                     )
+
+                    if [ "${#REPOS[@]}" -eq 0 ]; then
+                        echo "No enabled repositories found in config/repos.json"
+                        exit 1
+                    fi
 
                     CHANGED=()
 
@@ -67,6 +68,7 @@ jobs:
                     done
 
                     if [ "${{ inputs.force_build }}" = "true" ]; then
+                        CHANGED=()
                         for REPO in "${REPOS[@]}"; do
                             OWNER=$(echo "$REPO" | cut -d'/' -f1)
                             REMOTE_SHA=$(git ls-remote "https://github.com/$REPO.git" HEAD | cut -f1)
@@ -99,11 +101,28 @@ jobs:
             matrix: ${{ fromJson(needs.check.outputs.matrix) }}
 
         steps:
-            -   name: Set up Java environment 🔧
+            -   name: Set up Java 17 for Gradle 🔧
                 uses: actions/setup-java@ad2b38190b15e4d6bdf0c97fb4fca8412226d287 # v5
                 with:
                     java-version: '17'
                     distribution: 'temurin'
+
+            -   name: Set up Java 8 compiler toolchain ☕
+                uses: actions/setup-java@ad2b38190b15e4d6bdf0c97fb4fca8412226d287 # v5
+                with:
+                    java-version: '8'
+                    distribution: 'temurin'
+
+            -   name: Set up Java 11 compiler toolchain ☕
+                uses: actions/setup-java@ad2b38190b15e4d6bdf0c97fb4fca8412226d287 # v5
+                with:
+                    java-version: '11'
+                    distribution: 'temurin'
+
+            -   name: Restore Java 17 as the Gradle runtime
+                run: |
+                    echo "JAVA_HOME=$JAVA_HOME_17_X64" >> "$GITHUB_ENV"
+                    echo "$JAVA_HOME_17_X64/bin" >> "$GITHUB_PATH"
 
             -   name: Set up Gradle environment 📦
                 uses: gradle/actions/setup-gradle@90ddb51e90a5fd9ba75f40cf85156b7b41bf76a3 # v6
@@ -163,7 +182,9 @@ jobs:
 
             -   name: Run assemble tasks 🏗️
                 working-directory: target-repo
-                run: ./gradlew assemble --rerun-tasks
+                env:
+                    TOOLCHAIN_PATHS: "${{ env.JAVA_HOME_8_X64 }},${{ env.JAVA_HOME_11_X64 }}"
+                run: ./gradlew -Dorg.gradle.java.installations.paths="$TOOLCHAIN_PATHS" assemble --rerun-tasks
 
             -   name: Process with d8 🚀
                 working-directory: target-repo
@@ -175,12 +196,16 @@ jobs:
                     if [ -f "$LIB_PATH" ]; then
                         d8 --release "$LIB_PATH" --output "$OUT_PATH"
                     else
-                        FALLBACK=$(find build/libs -name "*.jar" | head -1)
+                        FALLBACK=$(find build/libs -name "*.jar" ! -name "*-sources.jar" ! -name "*-javadoc.jar" ! -name "${OWNER}.jar" | head -1)
                         [ -n "$FALLBACK" ] && d8 --release "$FALLBACK" --output "$OUT_PATH"
                     fi
 
-                    # Save new SHA
-                    echo "${{ matrix.sha }}" > "build/libs/${OWNER}.sha"
+                    # Save new SHA only if the output JAR was produced
+                    if [ -s "$OUT_PATH" ]; then
+                        echo "${{ matrix.sha }}" > "build/libs/${OWNER}.sha"
+                    else
+                        echo "⚠️ Expected output JAR $OUT_PATH was not produced; skipping .sha write"
+                    fi
                 continue-on-error: true
 
             -   name: Extract parser metadata 📋
@@ -263,7 +288,7 @@ jobs:
     # ─────────────────────────────────────────────
     release:
         needs: [check, build]
-        if: needs.check.outputs.has_changes == 'true'
+        if: ${{ always() && !cancelled() && needs.check.outputs.has_changes == 'true' && (needs.build.result == 'success' || needs.build.result == 'failure') }}
         runs-on: ubuntu-latest
         steps:
             -   name: Checkout repo 🌏
@@ -275,17 +300,39 @@ jobs:
                     path: output
                     merge-multiple: true
 
-            -   name: Download latest existing release (for unchanged JARs) 📥
+            -   name: Check if any repo built successfully 📦
+                id: artifacts
+                run: |
+                    mkdir -p output
+                    NEW_JARS=$(find output -maxdepth 1 -name "*.jar" | wc -l)
+                    echo "Found ${NEW_JARS} newly built JAR(s)"
+                    if [ "$NEW_JARS" -gt 0 ]; then
+                        echo "has_jars=true" >> "$GITHUB_OUTPUT"
+                    else
+                        echo "has_jars=false" >> "$GITHUB_OUTPUT"
+                    fi
+
+            -   name: Download latest existing release (for unchanged/failed JARs) 📥
+                if: steps.artifacts.outputs.has_jars == 'true'
                 run: |
                     LATEST_TAG=$(gh release list --limit 1 --json tagName --jq '.[0].tagName' 2>/dev/null || echo "")
                     if [ -n "$LATEST_TAG" ]; then
-                        gh release download "$LATEST_TAG" --pattern "*.jar" --dir output 2>/dev/null || true
-                        gh release download "$LATEST_TAG" --pattern "*.sha" --dir output 2>/dev/null || true
+                        mkdir -p /tmp/prev_release
+                        gh release download "$LATEST_TAG" --pattern "*.jar" --dir /tmp/prev_release 2>/dev/null || true
+                        gh release download "$LATEST_TAG" --pattern "*.sha" --dir /tmp/prev_release 2>/dev/null || true
+                        for f in /tmp/prev_release/*.jar /tmp/prev_release/*.sha; do
+                            [ -f "$f" ] || continue
+                            BASE=$(basename "$f")
+                            if [ ! -f "output/$BASE" ]; then
+                                cp "$f" "output/$BASE"
+                            fi
+                        done
                     fi
                 env:
                     GH_TOKEN: ${{ github.token }}
 
             -   name: Publish new release 🌐
+                if: steps.artifacts.outputs.has_jars == 'true'
                 run: |
                     BUILD_DATE=$(date -u +"%Y.%m.%d-%H%M")
                     TAG="build-$BUILD_DATE"
@@ -293,6 +340,10 @@ jobs:
                     # Assemble changelog from all .md files (sorted alphabetically by owner)
                     {
                         echo "Updated parser JARs."
+                        if [ "${{ needs.build.result }}" = "failure" ]; then
+                            echo ""
+                            echo "⚠️ _Some repositories failed to build in this run; their previous JARs were kept._"
+                        fi
                         echo ""
                         for MD_FILE in output/*.md; do
                             [ -f "$MD_FILE" ] || continue
@@ -315,7 +366,7 @@ jobs:
     # ─────────────────────────────────────────────
     commit-index:
         needs: [check, build]
-        if: needs.check.outputs.has_changes == 'true'
+        if: ${{ always() && !cancelled() && needs.check.outputs.has_changes == 'true' && (needs.build.result == 'success' || needs.build.result == 'failure') }}
         runs-on: ubuntu-latest
         steps:
             -   name: Checkout repo 🌏
