@@ -116,8 +116,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://despair-manga.net",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=despair-manga.net&sz=64"
+    "baseUrl": "https://despair-world.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=despair-world.com&sz=64"
   },
   {
     "name": "DILARTUBE",
@@ -280,24 +280,14 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=manhuaus.com&sz=64"
   },
   {
-    "name": "MANHWACLAN",
-    "title": "ManhwaClan",
-    "lang": "en",
-    "contentType": "MANGA",
-    "nsfw": 0,
-    "isBroken": false,
-    "baseUrl": "https://manhwaclan.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=manhwaclan.com&sz=64"
-  },
-  {
     "name": "MARKAZ_RIWAYAT",
     "title": "مركز الروايات",
     "lang": "ar",
     "contentType": "NOVEL",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://markazriwayat.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=markazriwayat.com&sz=64"
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "ONMA",

@@ -240,6 +240,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=anisamanga.com&sz=64"
   },
   {
+    "name": "ANIVERSE",
+    "title": "Aniverse",
+    "lang": "fr",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://aniverse.fr",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=aniverse.fr&sz=64"
+  },
+  {
     "name": "ANSHSCANS",
     "title": "AnshScans",
     "lang": "en",
@@ -526,8 +536,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://3asq.org",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=3asq.org&sz=64"
+    "baseUrl": "https://3asq.online",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=3asq.online&sz=64"
   },
   {
     "name": "ASSORTEDSCANS",
@@ -648,6 +658,16 @@
     "isBroken": false,
     "baseUrl": "https://athenamanga.com",
     "iconUrl": "https://www.google.com/s2/favicons?domain=athenamanga.com&sz=64"
+  },
+  {
+    "name": "ATHREASCANS",
+    "title": "AthreaScans",
+    "lang": "en",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://athreascans.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=athreascans.com&sz=64"
   },
   {
     "name": "ATIKROST",
@@ -1630,6 +1650,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=demonslayerscan.com&sz=64"
   },
   {
+    "name": "DESPAIRMANGA",
+    "title": "Despair Manga",
+    "lang": "ar",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://despair-world.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=despair-world.com&sz=64"
+  },
+  {
     "name": "DESUME",
     "title": "Desu",
     "lang": "ru",
@@ -1996,8 +2026,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://elftoon.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=elftoon.com&sz=64"
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "ELITEMANGA",
@@ -2108,6 +2138,16 @@
     "isBroken": false,
     "baseUrl": "https://scythescans.com",
     "iconUrl": "https://www.google.com/s2/favicons?domain=scythescans.com&sz=64"
+  },
+  {
+    "name": "ESHADOW",
+    "title": "EShadow",
+    "lang": "ar",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://shadowss.net",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=shadowss.net&sz=64"
   },
   {
     "name": "ESOMANGA",
@@ -2410,6 +2450,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=frscans.com&sz=64"
   },
   {
+    "name": "FSICOMICS_EN",
+    "title": "FSI Comics (EN)",
+    "lang": "en",
+    "contentType": "HENTAI",
+    "nsfw": 1,
+    "isBroken": false,
+    "baseUrl": "https://en",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=en&sz=64"
+  },
+  {
     "name": "FURYMANGA",
     "title": "KingOfScans",
     "lang": "en",
@@ -2538,6 +2588,16 @@
     "isBroken": true,
     "baseUrl": "https://gekkou.site",
     "iconUrl": "https://www.google.com/s2/favicons?domain=gekkou.site&sz=64"
+  },
+  {
+    "name": "GENZTOONS",
+    "title": "Genz Toons",
+    "lang": "en",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://genztoons.org",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=genztoons.org&sz=64"
   },
   {
     "name": "GHOSTFANSUB",
@@ -3156,8 +3216,8 @@
     "contentType": "HENTAI",
     "nsfw": 1,
     "isBroken": false,
-    "baseUrl": "https://heytoon.net",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=heytoon.net&sz=64"
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "HHENTAIFR",
@@ -3740,6 +3800,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=kanzenin.info&sz=64"
   },
   {
+    "name": "KAPPABEAST",
+    "title": "KappaBeast",
+    "lang": "en",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://kappabeast.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=kappabeast.com&sz=64"
+  },
+  {
     "name": "KARH",
     "title": "Karh",
     "lang": "ar",
@@ -3776,8 +3846,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://www.silentquill.net",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.silentquill.net&sz=64"
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "KEDI",
@@ -3958,6 +4028,16 @@
     "isBroken": false,
     "baseUrl": "https://komiic.com",
     "iconUrl": "https://www.google.com/s2/favicons?domain=komiic.com&sz=64"
+  },
+  {
+    "name": "KOMIKAPK",
+    "title": "KomikAPK",
+    "lang": "id",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://komikapk.app",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=komikapk.app&sz=64"
   },
   {
     "name": "KOMIKAV",
@@ -4330,6 +4410,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=langgeek.net&sz=64"
   },
   {
+    "name": "LAVASCANS",
+    "title": "Lava Scans",
+    "lang": "ar",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://lavascans.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=lavascans.com&sz=64"
+  },
+  {
     "name": "LAVINIAFANSUB",
     "title": "LaviniaFansub",
     "lang": "tr",
@@ -4436,8 +4526,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://lekmanga.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=lekmanga.com&sz=64"
+    "baseUrl": "https://lekmanga.site",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=lekmanga.site&sz=64"
   },
   {
     "name": "LEKMANGAORG",
@@ -4446,8 +4536,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://lekmanga.org",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=lekmanga.org&sz=64"
+    "baseUrl": "https://manga-leko.site",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=manga-leko.site&sz=64"
   },
   {
     "name": "LELMANGA",
@@ -4591,13 +4681,13 @@
   },
   {
     "name": "LIKEMANGA",
-    "title": "LikeManga",
+    "title": "MGRead (LikeManga)",
     "lang": "en",
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://likemanga.ink",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=likemanga.ink&sz=64"
+    "baseUrl": "https://mgread.io",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=mgread.io&sz=64"
   },
   {
     "name": "LIKEMANGAIN",
@@ -5250,6 +5340,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=mangacute.com&sz=64"
   },
   {
+    "name": "MANGADAR",
+    "title": "MangaDar",
+    "lang": "ar",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://mangadar.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=mangadar.com&sz=64"
+  },
+  {
     "name": "MANGADASS",
     "title": "MangaDass",
     "lang": "en",
@@ -5530,6 +5630,26 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=mangahentai.me&sz=64"
   },
   {
+    "name": "MANGAHERE",
+    "title": "MangaHere (full site)",
+    "lang": "en",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://www.mangahere.cc",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.mangahere.cc&sz=64"
+  },
+  {
+    "name": "MANGAHERE_EN",
+    "title": "MangaHere",
+    "lang": "en",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://m.mangahere.cc",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=m.mangahere.cc&sz=64"
+  },
+  {
     "name": "MANGAHONA",
     "title": "MangaHona",
     "lang": "pl",
@@ -5615,7 +5735,7 @@
     "lang": "en",
     "contentType": "MANGA",
     "nsfw": 0,
-    "isBroken": false,
+    "isBroken": true,
     "baseUrl": "https://mgjinx.com",
     "iconUrl": "https://www.google.com/s2/favicons?domain=mgjinx.com&sz=64"
   },
@@ -5806,8 +5926,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://lekmanga.net",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=lekmanga.net&sz=64"
+    "baseUrl": "https://mangalik.net",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=mangalik.net&sz=64"
   },
   {
     "name": "MANGALEKO",
@@ -5866,8 +5986,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://manga-lionz.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=manga-lionz.com&sz=64"
+    "baseUrl": "https://manga-lionz.org",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=manga-lionz.org&sz=64"
   },
   {
     "name": "MANGALIVRE",
@@ -5938,6 +6058,16 @@
     "isBroken": true,
     "baseUrl": "https://manga-moons.net",
     "iconUrl": "https://www.google.com/s2/favicons?domain=manga-moons.net&sz=64"
+  },
+  {
+    "name": "MANGAMORI",
+    "title": "MangaMori",
+    "lang": "vi",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://mangamori.dev",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=mangamori.dev&sz=64"
   },
   {
     "name": "MANGAMUNDODRAMA",
@@ -6540,6 +6670,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=mangataro.org&sz=64"
   },
   {
+    "name": "MANGATEK",
+    "title": "MangaTek",
+    "lang": "ar",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://mangatek.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=mangatek.com&sz=64"
+  },
+  {
     "name": "MANGATELLERS",
     "title": "Mangatellers",
     "lang": "en",
@@ -6610,14 +6750,24 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=mangatr.app&sz=64"
   },
   {
+    "name": "MANGATUBE",
+    "title": "Manga Tube",
+    "lang": "de",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://manga-tube.me",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=manga-tube.me&sz=64"
+  },
+  {
     "name": "MANGATV",
     "title": "MangaTv",
     "lang": "es",
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://www.mangatv.net",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.mangatv.net&sz=64"
+    "baseUrl": "https://mangatv.net",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=mangatv.net&sz=64"
   },
   {
     "name": "MANGATXUNOFFICIAL",
@@ -7045,7 +7195,7 @@
     "lang": "en",
     "contentType": "MANGA",
     "nsfw": 0,
-    "isBroken": false,
+    "isBroken": true,
     "baseUrl": "https://kaliscan.io",
     "iconUrl": "https://www.google.com/s2/favicons?domain=kaliscan.io&sz=64"
   },
@@ -7315,9 +7465,9 @@
     "lang": "id",
     "contentType": "MANGA",
     "nsfw": 0,
-    "isBroken": true,
-    "baseUrl": "https://manhwalist.xyz",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=manhwalist.xyz&sz=64"
+    "isBroken": false,
+    "baseUrl": "https://m1.manhwalist.my.id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=m1.manhwalist.my.id&sz=64"
   },
   {
     "name": "MANHWALIST_ORG",
@@ -7410,6 +7560,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=manhwaraw.com&sz=64"
   },
   {
+    "name": "MANHWAREAD",
+    "title": "ManhwaRead",
+    "lang": "en",
+    "contentType": "HENTAI",
+    "nsfw": 1,
+    "isBroken": false,
+    "baseUrl": "",
+    "iconUrl": ""
+  },
+  {
     "name": "MANHWASCO",
     "title": "ManhwaSco",
     "lang": "en",
@@ -7466,8 +7626,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://manhwaz.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=manhwaz.com&sz=64"
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "MANHWA_ES",
@@ -7690,6 +7850,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=id.mgkomik.cc&sz=64"
   },
   {
+    "name": "MGREADIO",
+    "title": "Mgread.io",
+    "lang": "en",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://mgread.io",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=mgread.io&sz=64"
+  },
+  {
     "name": "MHSCANS",
     "title": "MhScans",
     "lang": "es",
@@ -7798,6 +7968,16 @@
     "isBroken": false,
     "baseUrl": "",
     "iconUrl": ""
+  },
+  {
+    "name": "MISTSCANS",
+    "title": "Mist Scans",
+    "lang": "en",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://mistscans.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=mistscans.com&sz=64"
   },
   {
     "name": "MMDAOS",
@@ -8536,8 +8716,18 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://olympusbiblioteca.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=olympusbiblioteca.com&sz=64"
+    "baseUrl": "",
+    "iconUrl": ""
+  },
+  {
+    "name": "OLYMPUSSCANLATION",
+    "title": "Olympus Scanlation",
+    "lang": "es",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://olympusxyz.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=olympusxyz.com&sz=64"
   },
   {
     "name": "OMEGASCANS",
@@ -8995,9 +9185,9 @@
     "lang": "fr",
     "contentType": "MANGA",
     "nsfw": 0,
-    "isBroken": true,
-    "baseUrl": "https://poseidonscans.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=poseidonscans.com&sz=64"
+    "isBroken": false,
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "POTATOMANGA",
@@ -9038,6 +9228,16 @@
     "isBroken": true,
     "baseUrl": "https://prochan.pro",
     "iconUrl": "https://www.google.com/s2/favicons?domain=prochan.pro&sz=64"
+  },
+  {
+    "name": "PROCOMIC",
+    "title": "ProComic",
+    "lang": "ar",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "PROJETOSCANLATOR",
@@ -9748,6 +9948,16 @@
     "isBroken": false,
     "baseUrl": "https://samuraiscan.com",
     "iconUrl": "https://www.google.com/s2/favicons?domain=samuraiscan.com&sz=64"
+  },
+  {
+    "name": "SANASCANS",
+    "title": "Sana Scans",
+    "lang": "en",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://sanascans.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=sanascans.com&sz=64"
   },
   {
     "name": "SAPPHIRESCAN",
@@ -10510,6 +10720,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=strayfansub.com&sz=64"
   },
   {
+    "name": "SUBMANHWA",
+    "title": "Submanhwa",
+    "lang": "es",
+    "contentType": "HENTAI",
+    "nsfw": 1,
+    "isBroken": false,
+    "baseUrl": "https://submanhwa.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=submanhwa.com&sz=64"
+  },
+  {
     "name": "SUMMANGA",
     "title": "SumManga",
     "lang": "en",
@@ -10830,6 +11050,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=thrive.moe&sz=64"
   },
   {
+    "name": "THRIVEMOE",
+    "title": "Thrive.moe",
+    "lang": "id",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://thrive.moe",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=thrive.moe&sz=64"
+  },
+  {
     "name": "THUNDERSCANS",
     "title": "ThunderScans",
     "lang": "ar",
@@ -11128,6 +11358,16 @@
     "isBroken": false,
     "baseUrl": "https://toonizy.com",
     "iconUrl": "https://www.google.com/s2/favicons?domain=toonizy.com&sz=64"
+  },
+  {
+    "name": "TOONKOTSU",
+    "title": "Toonkotsu",
+    "lang": "en",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://toonkotsu.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=toonkotsu.com&sz=64"
   },
   {
     "name": "TOPCOMICPORNO",
@@ -11656,8 +11896,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "",
-    "iconUrl": ""
+    "baseUrl": "https://voratoon.co",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=voratoon.co&sz=64"
   },
   {
     "name": "VORTEXSCANS",
@@ -11730,6 +11970,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=webdexscans.com&sz=64"
   },
   {
+    "name": "WEBNEX",
+    "title": "Webnex",
+    "lang": "en",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://webnex.cc",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=webnex.cc&sz=64"
+  },
+  {
     "name": "WEBTOON",
     "title": "Webtoon.uk",
     "lang": "en",
@@ -11776,8 +12026,8 @@
     "contentType": "HENTAI",
     "nsfw": 1,
     "isBroken": false,
-    "baseUrl": "https://www.webtoon.xyz",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.webtoon.xyz&sz=64"
+    "baseUrl": "https://webtoon.xyz",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=webtoon.xyz&sz=64"
   },
   {
     "name": "WEEBCENTRAL",
@@ -11826,8 +12076,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://westmanga.co",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=westmanga.co&sz=64"
+    "baseUrl": "https://v1.westmanga.my",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=v1.westmanga.my&sz=64"
   },
   {
     "name": "WHALEMANGA",
