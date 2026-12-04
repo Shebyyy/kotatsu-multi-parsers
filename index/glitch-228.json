@@ -66,8 +66,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://v2.ainzscans01.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=v2.ainzscans01.com&sz=64"
+    "baseUrl": "https://v3.ainzscans01.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=v3.ainzscans01.com&sz=64"
   },
   {
     "name": "AIYUMANGASCANLATION",
@@ -481,13 +481,13 @@
   },
   {
     "name": "ARVENSCANS",
-    "title": "ArvenComics",
+    "title": "ArvenScans",
     "lang": "en",
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://arvencomics.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=arvencomics.com&sz=64"
+    "baseUrl": "https://arvenscans.net",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=arvenscans.net&sz=64"
   },
   {
     "name": "ARYASCANS",
@@ -601,7 +601,7 @@
   },
   {
     "name": "ASURASCANS",
-    "title": "Asura Scans",
+    "title": "AsuraComic",
     "lang": "en",
     "contentType": "MANGA",
     "nsfw": 0,
@@ -1380,6 +1380,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=v2.comiz.net&sz=64"
   },
   {
+    "name": "COMIZYIO",
+    "title": "Comizy.io",
+    "lang": "en",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://comizy.io",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=comizy.io&sz=64"
+  },
+  {
     "name": "COMX",
     "title": "Com-X",
     "lang": "ru",
@@ -1876,8 +1886,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://drakecomic.org",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=drakecomic.org&sz=64"
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "DREAMSCAN",
@@ -3300,6 +3310,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=hivetoons.org&sz=64"
   },
   {
+    "name": "HIZOMANGA",
+    "title": "HizoManga",
+    "lang": "ar",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://hizomanga.net",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hizomanga.net&sz=64"
+  },
+  {
     "name": "HMANGABAT",
     "title": "MangaBat",
     "lang": "en",
@@ -3955,9 +3975,9 @@
     "lang": "id",
     "contentType": "HENTAI",
     "nsfw": 1,
-    "isBroken": true,
-    "baseUrl": "https://klikmanga.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=klikmanga.com&sz=64"
+    "isBroken": false,
+    "baseUrl": "https://klikmanga.org",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=klikmanga.org&sz=64"
   },
   {
     "name": "KLMANHUA",
@@ -6836,8 +6856,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://mangaworld.mx",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=mangaworld.mx&sz=64"
+    "baseUrl": "https://www.mangaworld.me",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.mangaworld.me&sz=64"
   },
   {
     "name": "MANGAWORLDADULT",
@@ -6846,8 +6866,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://mangaworldadult.net",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=mangaworldadult.net&sz=64"
+    "baseUrl": "https://www.mangaworldadult.org",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.mangaworldadult.org&sz=64"
   },
   {
     "name": "MANGAWOW",
@@ -7846,8 +7866,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://id.mgkomik.cc",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=id.mgkomik.cc&sz=64"
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "MGREADIO",
@@ -7866,8 +7886,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://mhscans.mundoalterno.org",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=mhscans.mundoalterno.org&sz=64"
+    "baseUrl": "https://mhscans.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=mhscans.com&sz=64"
   },
   {
     "name": "MI2MANGAES",
@@ -10376,8 +10396,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://id.shinigami.asia",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=id.shinigami.asia&sz=64"
+    "baseUrl": "https://s1.shinigami.mx",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=s1.shinigami.mx&sz=64"
   },
   {
     "name": "SHIRAKAMI",
@@ -10586,8 +10606,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://softkomik.co",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=softkomik.co&sz=64"
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "SOLOOSCAN",
@@ -10616,8 +10636,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://v1.soulscans.org",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=v1.soulscans.org&sz=64"
+    "baseUrl": "https://v1.soulscans.asia",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=v1.soulscans.asia&sz=64"
   },
   {
     "name": "SPIDERSCANS",
@@ -11916,8 +11936,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://vymanga.net",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=vymanga.net&sz=64"
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "VYVYMANGA",
@@ -12656,8 +12676,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://zinmanga.net",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=zinmanga.net&sz=64"
+    "baseUrl": "https://www.zinmanga.net",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.zinmanga.net&sz=64"
   },
   {
     "name": "ZINMANGA_CC",
