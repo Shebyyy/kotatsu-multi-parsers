@@ -306,8 +306,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://aquareader.org",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=aquareader.org&sz=64"
+    "baseUrl": "https://aquamanga.io",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=aquamanga.io&sz=64"
   },
   {
     "name": "ARABSDOUJIN",
@@ -4501,13 +4501,13 @@
   },
   {
     "name": "LUACOMIC_COM",
-    "title": "Lua Scans",
+    "title": "Lua Comic",
     "lang": "en",
     "contentType": "MANGA",
     "nsfw": 0,
-    "isBroken": true,
-    "baseUrl": "https://luacomic.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=luacomic.com&sz=64"
+    "isBroken": false,
+    "baseUrl": "https://luacomic.org",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=luacomic.org&sz=64"
   },
   {
     "name": "LUFFYMANGA",
@@ -7438,6 +7438,16 @@
     "isBroken": false,
     "baseUrl": "",
     "iconUrl": ""
+  },
+  {
+    "name": "MISTSCANS",
+    "title": "Mist Scans",
+    "lang": "en",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://mistscans.org",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=mistscans.org&sz=64"
   },
   {
     "name": "MMDAOS",
