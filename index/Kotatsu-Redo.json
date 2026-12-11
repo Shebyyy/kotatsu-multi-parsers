@@ -10106,8 +10106,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://genzupdates.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=genzupdates.com&sz=64"
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "SUSHISCAN",
