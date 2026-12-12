@@ -240,6 +240,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=anisamanga.com&sz=64"
   },
   {
+    "name": "ANNAS_ARCHIVE",
+    "title": "Anna's Archive",
+    "lang": "",
+    "contentType": "BOOK",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "",
+    "iconUrl": ""
+  },
+  {
     "name": "ANSHSCANS",
     "title": "AnshScans",
     "lang": "en",
@@ -1134,6 +1144,16 @@
     "title": "Chikari",
     "lang": "en",
     "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://chikari.moe",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=chikari.moe&sz=64"
+  },
+  {
+    "name": "CHIKARI_NOVELS",
+    "title": "Chikari Novels",
+    "lang": "en",
+    "contentType": "NOVEL",
     "nsfw": 0,
     "isBroken": false,
     "baseUrl": "https://chikari.moe",
@@ -4358,6 +4378,16 @@
     "isBroken": false,
     "baseUrl": "https://www.lianscans.com",
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.lianscans.com&sz=64"
+  },
+  {
+    "name": "LIBGEN",
+    "title": "Library Genesis",
+    "lang": "",
+    "contentType": "BOOK",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "LICHMANGAS",
@@ -8010,6 +8040,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=norterose.com.br&sz=64"
   },
   {
+    "name": "NOVELARCHIVE",
+    "title": "Novel Archive",
+    "lang": "en",
+    "contentType": "NOVEL",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://novelarchive.st",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=novelarchive.st&sz=64"
+  },
+  {
     "name": "NOVELCROW",
     "title": "NovelCrow",
     "lang": "en",
@@ -8028,6 +8068,16 @@
     "isBroken": false,
     "baseUrl": "https://novelmic.com",
     "iconUrl": "https://www.google.com/s2/favicons?domain=novelmic.com&sz=64"
+  },
+  {
+    "name": "NOVELPING",
+    "title": "NovelPing",
+    "lang": "en",
+    "contentType": "NOVEL",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://novelping.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=novelping.com&sz=64"
   },
   {
     "name": "NOVELSTOWN",
@@ -11908,6 +11958,16 @@
     "isBroken": false,
     "baseUrl": "https://zin-manga.com",
     "iconUrl": "https://www.google.com/s2/favicons?domain=zin-manga.com&sz=64"
+  },
+  {
+    "name": "ZLIBRARY",
+    "title": "Z-Library",
+    "lang": "",
+    "contentType": "BOOK",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "ZSCANLATION",
