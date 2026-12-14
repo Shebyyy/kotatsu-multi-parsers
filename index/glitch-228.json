@@ -316,8 +316,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://aquareader.org",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=aquareader.org&sz=64"
+    "baseUrl": "https://aquamanga.io",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=aquamanga.io&sz=64"
   },
   {
     "name": "ARABSDOUJIN",
@@ -486,8 +486,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://arvenscans.net",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=arvenscans.net&sz=64"
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "ARYASCANS",
@@ -2928,6 +2928,16 @@
     "isBroken": false,
     "baseUrl": "https://reader.hastateam.com",
     "iconUrl": "https://www.google.com/s2/favicons?domain=reader.hastateam.com&sz=64"
+  },
+  {
+    "name": "HATSU",
+    "title": "Hatsu",
+    "lang": "id",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://new.hatsu.to",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=new.hatsu.to&sz=64"
   },
   {
     "name": "HAYALISTIC",
