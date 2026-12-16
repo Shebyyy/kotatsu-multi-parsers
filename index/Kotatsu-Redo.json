@@ -6120,6 +6120,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=mangasiginagi.com&sz=64"
   },
   {
+    "name": "MANGASKAI",
+    "title": "MangasKai",
+    "lang": "fr",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://mangaskai.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=mangaskai.com&sz=64"
+  },
+  {
     "name": "MANGASNOSEKAI",
     "title": "MangasNoSekai",
     "lang": "es",
@@ -6141,13 +6151,13 @@
   },
   {
     "name": "MANGASORIGINES",
-    "title": "MangasOrigines.fr",
+    "title": "MangasOrigines (Mangas Kaï)",
     "lang": "fr",
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://mangas-origines.fr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=mangas-origines.fr&sz=64"
+    "baseUrl": "https://mangaskai.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=mangaskai.com&sz=64"
   },
   {
     "name": "MANGASORIGINESUNOFFICIAL",
@@ -6303,11 +6313,11 @@
     "name": "MANGATOP",
     "title": "MangaTop",
     "lang": "",
-    "contentType": "HENTAI",
-    "nsfw": 1,
-    "isBroken": true,
-    "baseUrl": "https://mangatop.site",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=mangatop.site&sz=64"
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://mangatop.org",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=mangatop.org&sz=64"
   },
   {
     "name": "MANGATOWN",
@@ -9186,8 +9196,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://rimuscan.fr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=rimuscan.fr&sz=64"
+    "baseUrl": "https://rimucomics.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=rimucomics.com&sz=64"
   },
   {
     "name": "RINKOCOMICS",
@@ -9796,8 +9806,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://s1.shinigami.mx",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=s1.shinigami.mx&sz=64"
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "SHIRAKAMI",
