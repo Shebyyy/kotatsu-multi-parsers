@@ -245,7 +245,7 @@
     "lang": "",
     "contentType": "BOOK",
     "nsfw": 0,
-    "isBroken": false,
+    "isBroken": true,
     "baseUrl": "",
     "iconUrl": ""
   },
@@ -11358,6 +11358,16 @@
     "isBroken": false,
     "baseUrl": "https://weebdex.org",
     "iconUrl": "https://www.google.com/s2/favicons?domain=weebdex.org&sz=64"
+  },
+  {
+    "name": "WELIB",
+    "title": "WeLib",
+    "lang": "",
+    "contentType": "BOOK",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "WELOMA",
