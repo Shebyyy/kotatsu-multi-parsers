@@ -6571,13 +6571,13 @@
   },
   {
     "name": "MANGASORIGINES",
-    "title": "MangasOrigines.fr",
+    "title": "MangasOrigines (Mangas Kaï)",
     "lang": "fr",
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://mangas-origines.fr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=mangas-origines.fr&sz=64"
+    "baseUrl": "https://mangaskai.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=mangaskai.com&sz=64"
   },
   {
     "name": "MANGASORIGINESUNOFFICIAL",
@@ -9786,8 +9786,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://rimuscan.fr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=rimuscan.fr&sz=64"
+    "baseUrl": "https://rimucomics.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=rimucomics.com&sz=64"
   },
   {
     "name": "RINKOCOMICS",
@@ -12598,6 +12598,16 @@
     "isBroken": true,
     "baseUrl": "https://yurineko.site",
     "iconUrl": "https://www.google.com/s2/favicons?domain=yurineko.site&sz=64"
+  },
+  {
+    "name": "YURIONLINE",
+    "title": "YuriOnline",
+    "lang": "es",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://yuri-online.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=yuri-online.com&sz=64"
   },
   {
     "name": "ZAHARD",
