@@ -5325,7 +5325,7 @@
     "lang": "en",
     "contentType": "MANGA",
     "nsfw": 0,
-    "isBroken": true,
+    "isBroken": false,
     "baseUrl": "https://mangahub.io",
     "iconUrl": "https://www.google.com/s2/favicons?domain=mangahub.io&sz=64"
   },
@@ -8080,6 +8080,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=novelarchive.st&sz=64"
   },
   {
+    "name": "NOVELCOOL_EN",
+    "title": "NovelCool (English)",
+    "lang": "en",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://www.novelcool.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.novelcool.com&sz=64"
+  },
+  {
     "name": "NOVELCROW",
     "title": "NovelCrow",
     "lang": "en",
@@ -8540,6 +8550,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=pixhentai.com&sz=64"
   },
   {
+    "name": "PLATINUMLILYSCAN",
+    "title": "Platinum Lily Scan",
+    "lang": "es",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://platinumlilyscan.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=platinumlilyscan.com&sz=64"
+  },
+  {
     "name": "PLATINUMSCANS",
     "title": "PlatinumScans",
     "lang": "en",
@@ -8768,6 +8788,16 @@
     "isBroken": false,
     "baseUrl": "https://qimanhwa.com",
     "iconUrl": "https://www.google.com/s2/favicons?domain=qimanhwa.com&sz=64"
+  },
+  {
+    "name": "QTOON_EN",
+    "title": "QToon (English)",
+    "lang": "en",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://qtoon.org",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=qtoon.org&sz=64"
   },
   {
     "name": "QUAANHDAOCUTEO",
@@ -11028,6 +11058,16 @@
     "isBroken": false,
     "baseUrl": "https://www.tyrantscans.com",
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.tyrantscans.com&sz=64"
+  },
+  {
+    "name": "UCHUUJINMANGAS",
+    "title": "Uchuujin Mangas",
+    "lang": "es",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://uchuujinmangas.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=uchuujinmangas.com&sz=64"
   },
   {
     "name": "UKIYOTOON",
