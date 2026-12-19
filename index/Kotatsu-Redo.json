@@ -6350,6 +6350,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=mangatr.app&sz=64"
   },
   {
+    "name": "MANGATUK",
+    "title": "MangaTuk",
+    "lang": "ar",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://mangatuk.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=mangatuk.com&sz=64"
+  },
+  {
     "name": "MANGATV",
     "title": "MangaTv",
     "lang": "es",
@@ -6601,13 +6611,13 @@
   },
   {
     "name": "MANGA_SCANTRAD",
-    "title": "MangaScantrad.io",
+    "title": "MangaScantrad",
     "lang": "fr",
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://manga-scantrad.io",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=manga-scantrad.io&sz=64"
+    "baseUrl": "https://manga-scantrad.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=manga-scantrad.com&sz=64"
   },
   {
     "name": "MANGA_WTF",
@@ -11878,6 +11888,16 @@
     "isBroken": true,
     "baseUrl": "https://yurineko.site",
     "iconUrl": "https://www.google.com/s2/favicons?domain=yurineko.site&sz=64"
+  },
+  {
+    "name": "YURIONAIR",
+    "title": "Yuri On Air",
+    "lang": "pt",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://yurionair.top",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=yurionair.top&sz=64"
   },
   {
     "name": "YURIONLINE",
