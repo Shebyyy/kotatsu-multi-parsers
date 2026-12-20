@@ -9130,6 +9130,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=pixhentai.com&sz=64"
   },
   {
+    "name": "PIXIV_EN",
+    "title": "Pixiv (English)",
+    "lang": "en",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://pixiv.net",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=pixiv.net&sz=64"
+  },
+  {
     "name": "PLATINUMLILYSCAN",
     "title": "Platinum Lily Scan",
     "lang": "es",

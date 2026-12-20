@@ -1305,9 +1305,9 @@
     "lang": "en",
     "contentType": "MANGA",
     "nsfw": 0,
-    "isBroken": true,
-    "baseUrl": "https://comix.to",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=comix.to&sz=64"
+    "isBroken": false,
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "COMIZ",
