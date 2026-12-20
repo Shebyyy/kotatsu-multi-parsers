@@ -110,6 +110,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=cenele.com&sz=64"
   },
   {
+    "name": "COFFEEMANGA",
+    "title": "Coffee Manga",
+    "lang": "en",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://coffeemanga.net",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=coffeemanga.net&sz=64"
+  },
+  {
     "name": "DESPAIRMANGA",
     "title": "Despair Manga",
     "lang": "ar",
