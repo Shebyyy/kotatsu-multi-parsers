@@ -66,8 +66,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://v3.ainzscans01.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=v3.ainzscans01.com&sz=64"
+    "baseUrl": "https://v1.ainzscans.uk",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=v1.ainzscans.uk&sz=64"
   },
   {
     "name": "AIYUMANGASCANLATION",
@@ -528,6 +528,16 @@
     "isBroken": false,
     "baseUrl": "https://asialotuss.com",
     "iconUrl": "https://www.google.com/s2/favicons?domain=asialotuss.com&sz=64"
+  },
+  {
+    "name": "ASMODEUSSCANS",
+    "title": "Asmodeus Scans",
+    "lang": "en",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://asmotoon.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=asmotoon.com&sz=64"
   },
   {
     "name": "ASQORG",
@@ -4886,8 +4896,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://02.lumosgg.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=02.lumosgg.com&sz=64"
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "LUNARHENTAI",
@@ -6790,6 +6800,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=manga-tube.me&sz=64"
   },
   {
+    "name": "MANGATUK",
+    "title": "MangaTuk",
+    "lang": "ar",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://mangatuk.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=mangatuk.com&sz=64"
+  },
+  {
     "name": "MANGATV",
     "title": "MangaTv",
     "lang": "es",
@@ -7061,13 +7081,13 @@
   },
   {
     "name": "MANGA_SCANTRAD",
-    "title": "MangaScantrad.io",
+    "title": "MangaScantrad",
     "lang": "fr",
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://manga-scantrad.io",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=manga-scantrad.io&sz=64"
+    "baseUrl": "https://manga-scantrad.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=manga-scantrad.com&sz=64"
   },
   {
     "name": "MANGA_WTF",
@@ -9110,6 +9130,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=pixhentai.com&sz=64"
   },
   {
+    "name": "PLATINUMLILYSCAN",
+    "title": "Platinum Lily Scan",
+    "lang": "es",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://platinumlilyscan.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=platinumlilyscan.com&sz=64"
+  },
+  {
     "name": "PLATINUMSCANS",
     "title": "PlatinumScans",
     "lang": "en",
@@ -9338,6 +9368,16 @@
     "isBroken": false,
     "baseUrl": "https://qimanhwa.com",
     "iconUrl": "https://www.google.com/s2/favicons?domain=qimanhwa.com&sz=64"
+  },
+  {
+    "name": "QTOON_EN",
+    "title": "QToon (English)",
+    "lang": "en",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://qtoon.org",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=qtoon.org&sz=64"
   },
   {
     "name": "QUAANHDAOCUTEO",
@@ -11710,6 +11750,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.tyrantscans.com&sz=64"
   },
   {
+    "name": "UCHUUJINMANGAS",
+    "title": "Uchuujin Mangas",
+    "lang": "es",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://uchuujinmangas.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=uchuujinmangas.com&sz=64"
+  },
+  {
     "name": "UKIYOTOON",
     "title": "UkiyoToon",
     "lang": "es",
@@ -12036,8 +12086,8 @@
     "contentType": "HENTAI",
     "nsfw": 1,
     "isBroken": false,
-    "baseUrl": "https://webtoonscan.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=webtoonscan.com&sz=64"
+    "baseUrl": "https://webtoonscan.org",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=webtoonscan.org&sz=64"
   },
   {
     "name": "WEBTOONTR",
@@ -12576,8 +12626,8 @@
     "contentType": "HENTAI",
     "nsfw": 1,
     "isBroken": false,
-    "baseUrl": "https://yurilabs.my.id",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=yurilabs.my.id&sz=64"
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "YURILIVE",
@@ -12598,6 +12648,16 @@
     "isBroken": true,
     "baseUrl": "https://yurineko.site",
     "iconUrl": "https://www.google.com/s2/favicons?domain=yurineko.site&sz=64"
+  },
+  {
+    "name": "YURIONAIR",
+    "title": "Yuri On Air",
+    "lang": "pt",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://yurionair.top",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=yurionair.top&sz=64"
   },
   {
     "name": "YURIONLINE",
