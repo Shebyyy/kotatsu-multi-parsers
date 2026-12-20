@@ -205,9 +205,9 @@
     "lang": "fr",
     "contentType": "MANGA",
     "nsfw": 0,
-    "isBroken": true,
-    "baseUrl": "https://anime-sama.eu",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=anime-sama.eu&sz=64"
+    "isBroken": false,
+    "baseUrl": "https://anime-sama.tv",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anime-sama.tv&sz=64"
   },
   {
     "name": "ANIMEXNOVEL",

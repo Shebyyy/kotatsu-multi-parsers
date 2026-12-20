@@ -2180,6 +2180,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=fenixproject.site&sz=64"
   },
   {
+    "name": "FENRIR_REALM",
+    "title": "Fenrir Realm",
+    "lang": "en",
+    "contentType": "NOVEL",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://fenrirealm.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=fenrirealm.com&sz=64"
+  },
+  {
     "name": "FIREFORCE",
     "title": "FireForce",
     "lang": "fr",
@@ -6806,8 +6816,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://manhuaus.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=manhuaus.com&sz=64"
+    "baseUrl": "https://manhuaus.club",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=manhuaus.club&sz=64"
   },
   {
     "name": "MANHUAUSS",

@@ -340,6 +340,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=seanovel.org&sz=64"
   },
   {
+    "name": "SKYWORLDTL",
+    "title": "سماء الروايات",
+    "lang": "ar",
+    "contentType": "NOVEL",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://www.skyworldtl.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.skyworldtl.com&sz=64"
+  },
+  {
     "name": "SUNOVELS",
     "title": "شمس الروايات",
     "lang": "ar",
