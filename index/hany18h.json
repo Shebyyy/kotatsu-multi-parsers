@@ -320,6 +320,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=procomic.pro&sz=64"
   },
   {
+    "name": "REALMNOVEL",
+    "title": "عالم الروايات بالعربي (Realm Novel)",
+    "lang": "ar",
+    "contentType": "NOVEL",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://realmnovel.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=realmnovel.com&sz=64"
+  },
+  {
     "name": "REWAYAT",
     "title": "نادي الروايات",
     "lang": "ar",
