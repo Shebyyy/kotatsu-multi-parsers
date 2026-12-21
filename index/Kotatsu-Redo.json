@@ -66,8 +66,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://v3.ainzscans01.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=v3.ainzscans01.com&sz=64"
+    "baseUrl": "https://v1.ainzscans.uk",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=v1.ainzscans.uk&sz=64"
   },
   {
     "name": "AIYUMANGASCANLATION",
@@ -6155,7 +6155,7 @@
     "lang": "fr",
     "contentType": "MANGA",
     "nsfw": 0,
-    "isBroken": false,
+    "isBroken": true,
     "baseUrl": "https://mangaskai.com",
     "iconUrl": "https://www.google.com/s2/favicons?domain=mangaskai.com&sz=64"
   },
@@ -6181,7 +6181,7 @@
   },
   {
     "name": "MANGASORIGINES",
-    "title": "MangasOrigines (Mangas Kaï)",
+    "title": "Mangas Kaï",
     "lang": "fr",
     "contentType": "MANGA",
     "nsfw": 0,
