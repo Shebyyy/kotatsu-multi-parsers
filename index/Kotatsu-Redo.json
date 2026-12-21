@@ -920,6 +920,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=birdtoon.shop&sz=64"
   },
   {
+    "name": "BKKMANGA",
+    "title": "Bkkmanga",
+    "lang": "th",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://bkkmanga.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=bkkmanga.com&sz=64"
+  },
+  {
     "name": "BLOGTRUYEN",
     "title": "Blog Truyện",
     "lang": "vi",
@@ -10415,9 +10425,9 @@
     "lang": "en",
     "contentType": "MANGA",
     "nsfw": 0,
-    "isBroken": true,
-    "baseUrl": "https://templetoons.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=templetoons.com&sz=64"
+    "isBroken": false,
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "TEMPLESCANESP",
@@ -11468,6 +11478,16 @@
     "isBroken": false,
     "baseUrl": "",
     "iconUrl": ""
+  },
+  {
+    "name": "WETRIEDTLS",
+    "title": "We Tried TLS",
+    "lang": "en",
+    "contentType": "NOVEL",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://wetriedtls.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=wetriedtls.com&sz=64"
   },
   {
     "name": "WHALEMANGA",
