@@ -980,6 +980,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=birdtoon.shop&sz=64"
   },
   {
+    "name": "BKKMANGA",
+    "title": "Bkkmanga",
+    "lang": "th",
+    "contentType": "MANGA",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://bkkmanga.com",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=bkkmanga.com&sz=64"
+  },
+  {
     "name": "BLOGTRUYEN",
     "title": "Blog Truyện",
     "lang": "vi",
@@ -7276,8 +7286,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://manhuaus.com",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=manhuaus.com&sz=64"
+    "baseUrl": "https://manhuaus.club",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=manhuaus.club&sz=64"
   },
   {
     "name": "MANHUAUSS",
