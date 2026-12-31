@@ -4036,8 +4036,8 @@
     "contentType": "MANGA",
     "nsfw": 0,
     "isBroken": false,
-    "baseUrl": "https://komiku.org",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=komiku.org&sz=64"
+    "baseUrl": "",
+    "iconUrl": ""
   },
   {
     "name": "KOMIKZOID",
