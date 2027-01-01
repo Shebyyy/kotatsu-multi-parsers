@@ -3380,6 +3380,16 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=indo18h.com&sz=64"
   },
   {
+    "name": "INDOWEBNOVEL",
+    "title": "IndoWebNovel",
+    "lang": "id",
+    "contentType": "NOVEL",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://indowebnovel.id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=indowebnovel.id&sz=64"
+  },
+  {
     "name": "INFAMOUSSCANS",
     "title": "InfamousScans",
     "lang": "en",
@@ -4518,6 +4528,16 @@
     "isBroken": true,
     "baseUrl": "https://lire-scan.me",
     "iconUrl": "https://www.google.com/s2/favicons?domain=lire-scan.me&sz=64"
+  },
+  {
+    "name": "LITENOVEL",
+    "title": "LiteNovel",
+    "lang": "id",
+    "contentType": "NOVEL",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://litenovel.id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=litenovel.id&sz=64"
   },
   {
     "name": "LKSCANLATION",
@@ -9438,6 +9458,16 @@
     "isBroken": false,
     "baseUrl": "https://sakamotodays.fr",
     "iconUrl": "https://www.google.com/s2/favicons?domain=sakamotodays.fr&sz=64"
+  },
+  {
+    "name": "SAKURANOVEL",
+    "title": "SakuraNovel",
+    "lang": "id",
+    "contentType": "NOVEL",
+    "nsfw": 0,
+    "isBroken": false,
+    "baseUrl": "https://sakuranovel.id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=sakuranovel.id&sz=64"
   },
   {
     "name": "SAMURAISCAN",
